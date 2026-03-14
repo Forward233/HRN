@@ -1,0 +1,13 @@
+assets/3dmm_assets/
+assets/pretrained_models/
+assets/*.mat
+assets/*.npy
+assets/*.obj
+modelscope_cache/
+__pycache__/
+*.pyc
+test_output/
+*.zip
+my_images/
+HRN部署*.md
+HRN使用*.md
